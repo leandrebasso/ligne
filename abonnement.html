@@ -199,7 +199,7 @@ document.getElementById('souscription').addEventListener('submit', e => {
   }
   const plan = radios.find(r => r.checked);
   const sujet = 'Abonnement LIGNE — offre ' + plan.value + ' (' + plan.dataset.price + ' €/mois)';
-  const corps = [
+  const lignes = [
     'Bonjour,',
     '',
     'Je souhaite souscrire à l\'offre ' + plan.value + ' de LIGNE (' + plan.dataset.price + ' €/mois).',
@@ -209,13 +209,11 @@ document.getElementById('souscription').addEventListener('submit', e => {
     'Métier : ' + f.metier.value,
     'Téléphone : ' + f.tel.value.trim(),
     'E-mail : ' + f.email.value.trim(),
-    'Ville : ' + f.ville.value.trim(),
-    f.message.value.trim() ? 'Précisions : ' + f.message.value.trim() : '',
-    '',
-    'Merci de m\'envoyer le lien de paiement et la date d\'installation.',
-    '',
-    'Bien à vous,'
-  ].filter(l => l !== '').join('\n');
+    'Ville : ' + f.ville.value.trim()
+  ];
+  if (f.message.value.trim()) lignes.push('', 'Précisions : ' + f.message.value.trim());
+  lignes.push('', 'Merci de m\'envoyer le lien de paiement et la date d\'installation.', '', 'Bien à vous,');
+  const corps = lignes.join('\n');
 
   location.href = 'mailto:leandre.basso7@gmail.com?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
 });
