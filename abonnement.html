@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Souscrire — LIGNE, l'agent vocal des artisans</title>
+<meta name="description" content="Choisissez votre offre LIGNE, laissez vos coordonnées : vous recevez par mail un lien de paiement sécurisé. Installation sous 48 h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  body{background:var(--paper)}
+  .sub-top{display:flex;align-items:center;justify-content:space-between;padding:26px 0 0}
+  .back{font-size:13px;letter-spacing:.02em;color:var(--muted);text-decoration:none}
+  .back:hover{color:var(--ink)}
+  .sub{padding:64px 0 90px}
+  .sub-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start;margin-top:36px}
+  .sub h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.6vw,64px);line-height:1.02;letter-spacing:-.02em;margin:14px 0 18px}
+  .sub-lead{max-width:44ch;color:var(--muted);font-size:16.5px;line-height:1.6}
+  .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:34px 0 30px}
+  .pick{position:relative;display:block;cursor:pointer}
+  .pick input{position:absolute;opacity:0;inset:0}
+  .pick span{display:block;border:1px solid var(--line);border-radius:14px;padding:16px 15px;background:#fff;transition:.25s ease}
+  .pick b{display:block;font-family:var(--serif);font-weight:500;font-size:19px;margin-bottom:6px}
+  .pick i{font-style:normal;font-size:20px;font-family:var(--serif)}
+  .pick em{font-style:normal;font-size:11px;letter-spacing:.06em;color:var(--muted)}
+  .pick input:checked + span{border-color:var(--brick);box-shadow:0 0 0 3px rgba(196,86,47,.12)}
+  .pick input:focus-visible + span{outline:2px solid var(--brick);outline-offset:3px}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{display:flex;flex-direction:column;gap:7px}
+  .field.full{grid-column:1/-1}
+  .field label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .field input,.field select,.field textarea{
+    font-family:var(--sans);font-size:15px;color:var(--ink);background:#fff;
+    border:1px solid var(--line);border-radius:11px;padding:13px 14px;width:100%;
+    transition:border-color .2s ease,box-shadow .2s ease}
+  .field textarea{min-height:96px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--brick);box-shadow:0 0 0 3px rgba(196,86,47,.12)}
+  .form .btn{margin-top:8px;width:100%;justify-content:center}
+  .fine{font-size:12px;line-height:1.65;color:var(--muted);margin-top:14px}
+  .fine a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+  .recap{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;position:sticky;top:28px}
+  .recap .label{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--brick);margin-bottom:16px}
+  .recap h2{font-family:var(--serif);font-size:26px;font-weight:500;margin-bottom:4px}
+  .recap .rprice{font-family:var(--serif);font-size:44px;letter-spacing:-.02em;line-height:1.1;margin:10px 0 2px}
+  .recap .rprice small{font-family:var(--sans);font-size:12px;letter-spacing:.06em;color:var(--muted);margin-left:6px}
+  .recap ul{list-style:none;margin:20px 0 0;border-top:1px solid var(--line)}
+  .recap li{padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--muted);display:flex;gap:10px}
+  .recap li::before{content:"✓";color:var(--brick);font-size:12px}
+  .recap .note{margin-top:18px;font-size:12px;line-height:1.6;color:var(--muted)}
+  .steps-3{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+  .steps-3 span b{display:block;font-family:var(--serif);font-size:15px;color:var(--ink);margin-bottom:3px;font-weight:500}
+  @media (max-width:900px){
+    .sub-grid{grid-template-columns:1fr;gap:34px}
+    .recap{position:static;order:-1}
+    .picks{grid-template-columns:1fr}
+    .form{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap sub-top">
+  <a class="logo" href="index.html">LIGNE<span>.</span></a>
+  <a class="back" href="index.html">← Retour au site</a>
+</div>
+
+<main class="wrap sub">
+  <p class="label">Souscription</p>
+  <h1>Prenez l'agent.<br><em style="color:var(--brick)">On s'occupe du téléphone.</em></h1>
+  <p class="sub-lead">Choisissez votre offre et laissez vos coordonnées. Vous recevez par mail un lien de paiement sécurisé, puis l'agent est installé sous 48 h — sans changer votre numéro.</p>
+
+  <div class="sub-grid">
+    <div>
+      <div class="picks" role="radiogroup" aria-label="Choisir une offre">
+        <label class="pick">
+          <input type="radio" name="offre" value="Essentiel" data-price="60">
+          <span><b>Essentiel</b><i>60 €</i> <em>/ mois</em></span>
+        </label>
+        <label class="pick">
+          <input type="radio" name="offre" value="Pro" data-price="99" checked>
+          <span><b>Pro</b><i>99 €</i> <em>/ mois</em></span>
+        </label>
+        <label class="pick">
+          <input type="radio" name="offre" value="Multi" data-price="150">
+          <span><b>Multi</b><i>150 €</i> <em>/ mois</em></span>
+        </label>
+      </div>
+
+      <form class="form" id="souscription" novalidate>
+        <div class="field">
+          <label for="prenom">Prénom</label>
+          <input id="prenom" name="prenom" autocomplete="given-name" required placeholder="Marc">
+        </div>
+        <div class="field">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" autocomplete="family-name" required placeholder="Dubois">
+        </div>
+        <div class="field">
+          <label for="metier">Métier</label>
+          <select id="metier" name="metier">
+            <option>Plomberie</option>
+            <option>Électricité</option>
+            <option>Chauffage</option>
+            <option>Serrurerie</option>
+            <option>Toiture</option>
+            <option>Maintenance</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="tel">Téléphone</label>
+          <input id="tel" name="tel" type="tel" autocomplete="tel" required placeholder="06 12 34 56 78">
+        </div>
+        <div class="field full">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="vous@exemple.fr">
+        </div>
+        <div class="field full">
+          <label for="ville">Ville et code postal</label>
+          <input id="ville" name="ville" autocomplete="postal-code" placeholder="13100 Aix-en-Provence">
+        </div>
+        <div class="field full">
+          <label for="message">Précisions (facultatif)</label>
+          <textarea id="message" name="message" placeholder="Nombre d'appels par jour, horaires, agenda utilisé…"></textarea>
+        </div>
+
+        <div class="field full">
+          <button class="btn" type="submit">Recevoir mon lien de paiement</button>
+          <p class="fine">Le bouton ouvre votre messagerie avec le récapitulatif déjà rédigé, à envoyer à <a href="mailto:leandre.basso7@gmail.com">leandre.basso7@gmail.com</a>. Vous recevez en retour un lien de paiement par carte bancaire. Aucun prélèvement sans votre accord.</p>
+        </div>
+      </form>
+    </div>
+
+    <aside class="recap" aria-live="polite">
+      <p class="label">Votre offre</p>
+      <h2 id="rNom">Pro</h2>
+      <p class="rprice"><span id="rPrix">99</span> € <small>/ mois</small></p>
+      <ul id="rList">
+        <li>Tout l'Essentiel</li>
+        <li>Deuxième numéro et agenda partagé</li>
+        <li>Transfert immédiat vers vous en cas d'urgence</li>
+        <li>Script et voix personnalisés</li>
+      </ul>
+      <p class="note">Sans engagement. Installation en 48 h. Vous gardez votre numéro et votre agenda.</p>
+      <div class="steps-3">
+        <span><b>1.</b>Vous envoyez le formulaire</span>
+        <span><b>2.</b>Paiement par lien</span>
+        <span><b>3.</b>Agent en ligne</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer style="border-top:1px solid var(--line)">
+  <div class="wrap" style="padding:26px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)">
+    <span>LIGNE — agent vocal pour artisans</span>
+    <span><a href="mailto:leandre.basso7@gmail.com" style="color:var(--ink)">leandre.basso7@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+const PLANS = {
+  Essentiel: ["Appels entrants illimités","Prise de rendez-vous dans un agenda","SMS de confirmation au client","Résumé écrit après chaque appel"],
+  Pro: ["Tout l'Essentiel","Deuxième numéro et agenda partagé","Transfert immédiat vers vous en cas d'urgence","Script et voix personnalisés"],
+  Multi: ["Tout le Pro","Jusqu'à cinq agendas","Routage selon le métier et la zone","Statistiques d'appels et de rendez-vous"]
+};
+
+const radios = [...document.querySelectorAll('input[name="offre"]')];
+const rNom = document.getElementById('rNom');
+const rPrix = document.getElementById('rPrix');
+const rList = document.getElementById('rList');
+
+function refresh(){
+  const r = radios.find(x => x.checked) || radios[1];
+  rNom.textContent = r.value;
+  rPrix.textContent = r.dataset.price;
+  rList.innerHTML = PLANS[r.value].map(t => '<li>' + t + '</li>').join('');
+}
+
+const param = new URLSearchParams(location.search).get('offre');
+if (param) {
+  const target = radios.find(r => r.value.toLowerCase() === param.toLowerCase());
+  if (target) target.checked = true;
+}
+radios.forEach(r => r.addEventListener('change', refresh));
+refresh();
+
+document.getElementById('souscription').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target;
+  if (!f.prenom.value.trim() || !f.nom.value.trim() || !f.tel.value.trim() || !f.email.value.trim()) {
+    const first = f.querySelector('input:invalid') || f.prenom;
+    first.focus();
+    return;
+  }
+  const plan = radios.find(r => r.checked);
+  const sujet = 'Abonnement LIGNE — offre ' + plan.value + ' (' + plan.dataset.price + ' €/mois)';
+  const corps = [
+    'Bonjour,',
+    '',
+    'Je souhaite souscrire à l\'offre ' + plan.value + ' de LIGNE (' + plan.dataset.price + ' €/mois).',
+    '',
+    'Prénom : ' + f.prenom.value.trim(),
+    'Nom : ' + f.nom.value.trim(),
+    'Métier : ' + f.metier.value,
+    'Téléphone : ' + f.tel.value.trim(),
+    'E-mail : ' + f.email.value.trim(),
+    'Ville : ' + f.ville.value.trim(),
+    f.message.value.trim() ? 'Précisions : ' + f.message.value.trim() : '',
+    '',
+    'Merci de m\'envoyer le lien de paiement et la date d\'installation.',
+    '',
+    'Bien à vous,'
+  ].filter(l => l !== '').join('\n');
+
+  location.href = 'mailto:leandre.basso7@gmail.com?subject=' + encodeURIComponent(sujet) + '&body=' + encodeURIComponent(corps);
+});
+</script>
+</body>
+</html>
