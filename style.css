@@ -124,6 +124,9 @@ h1 em{font-style:italic;color:var(--brick)}
 .card li::before{content:"·";position:absolute;left:4px;color:var(--brick);font-weight:700;font-size:16px;top:6px}
 .card.featured li{color:#3E3B35;border-top-color:var(--line)}
 .card .btn{width:100%}
+.pricing .btn.ghost{color:var(--cream);border-color:rgba(247,243,234,.28)}
+.pricing .btn.ghost:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.pricing .card.ghost{background:transparent}
 .card.featured .btn{background:var(--ink);color:var(--cream)}
 .card.ghost{background:transparent}
 
