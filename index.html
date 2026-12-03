@@ -3,235 +3,220 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LIGNE — L'agent vocal des artisans</title>
-<meta name="description" content="Un agent vocal qui répond à votre place, qualifie la demande et pose le rendez-vous directement dans votre agenda. De 60 à 150 euros par mois.">
-<meta property="og:title" content="LIGNE — L'agent vocal des artisans">
+<title>LIGNE — Le standard téléphonique des artisans</title>
+<meta name="description" content="LIGNE répond aux appels que vous manquez, comprend la demande et pose le rendez-vous dans votre agenda. 99 euros par mois, installation en 48 heures.">
+<meta property="og:title" content="LIGNE — Le standard téléphonique des artisans">
 <meta property="og:description" content="Vous êtes sur le chantier. Le téléphone, c'est nous.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23F7F3EA'/><path d='M30 26v48h34' stroke='%23C4562F' stroke-width='10' fill='none'/></svg>">
+<link rel="icon" href="assets/favicon.png">
 </head>
 <body>
 
 <header class="top">
-  <a class="logo" href="#top">LIGNE<span>.</span></a>
-  <nav>
-    <a href="#comment">Comment ça marche</a>
-    <a href="#tarifs">Tarifs</a>
-    <a href="#faq">Questions</a>
-  </nav>
-  <a class="btn small" href="#tarifs">Voir les tarifs</a>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-trim.png" alt="LIGNE">
+    </a>
+    <nav class="nav">
+      <a href="#fonctionnement">Fonctionnement</a>
+      <a href="#inclus">Ce qui est inclus</a>
+      <a href="#tarif">Tarif</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="btn btn-navy" href="abonnement.html">Souscrire</a>
+  </div>
 </header>
 
-<main id="top">
+<main>
 
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="label">Agent vocal pour artisans</p>
-      <h1>Vous êtes sur le chantier.<br><em>Le téléphone, c'est nous.</em></h1>
-      <p class="lead">LIGNE décroche quand vous ne pouvez pas, comprend la demande, propose un créneau et l'inscrit directement dans votre agenda. Vous le retrouvez le soir, sans avoir rappelé personne.</p>
-      <div class="hero-actions">
-        <a class="btn" href="#tarifs">Découvrir les offres</a>
-        <a class="link" href="#ecoute">Écouter un appel <span>→</span></a>
+<section class="hero" id="haut">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Standard téléphonique pour artisans</p>
+      <h1>Votre téléphone décroche,<br>même quand vous êtes <em>sur le chantier</em>.</h1>
+      <p class="lead">LIGNE prend les appels que vous manquez, comprend ce que le client veut, propose de vrais créneaux de votre agenda et pose le rendez-vous. Vous recevez le résumé. Le client reçoit sa confirmation.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="abonnement.html">Souscrire — 99 € par mois</a>
+        <a class="btn btn-ghost" href="#fonctionnement">Voir comment ça marche</a>
       </div>
-      <p class="micro">Sans engagement · Installé en 48 h · Vous gardez votre numéro</p>
+      <p class="hero-note">Installation en 48 heures · Sans engagement · Votre numéro reste le vôtre</p>
     </div>
 
-    <div class="hero-visual">
-      <figure class="photo">
-        <img src="images/hero.jpg" alt="Artisan au téléphone devant son véhicule">
-      </figure>
-      <div class="call-card">
-        <div class="call-head"><span class="pulse"></span> Appel entrant · 14:32</div>
-        <p class="call-title">Fuite sous l'évier</p>
-        <p class="call-meta">Mme Rocher · Rue des Lilas · 3e étage</p>
-        <div class="call-done"><span>✓</span> Rendez-vous posé jeudi, 9 h 00</div>
+    <div class="callcard" aria-hidden="true">
+      <div class="row">
+        <span class="dot"></span>
+        <span class="who"><b>Appel manqué</b> · 14:32 · 06 12 34 56 78</span>
       </div>
-      <div class="badge-round">Répond en 2 sonneries</div>
+      <div class="bubble client">Bonjour, j'ai une fuite sous l'évier, ça coule pas mal.</div>
+      <div class="bubble agent">Je comprends. Je peux vous proposer jeudi à 9 heures ou à 14 heures.</div>
+      <div class="bubble client">Jeudi 9 heures, c'est parfait.</div>
+      <div class="result"><span class="check">✓</span> Rendez-vous posé · jeudi 9 h · SMS envoyé</div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="strip">
-    <div class="strip-item"><strong>24 h / 24</strong><span>y compris le dimanche et les jours fériés</span></div>
-    <div class="strip-item"><strong>Votre agenda</strong><span>Google, Outlook, ou votre logiciel de gestion</span></div>
-    <div class="strip-item"><strong>Votre voix</strong><span>un script écrit avec vous, dans vos mots</span></div>
-  </section>
-
-  <section class="split" id="comment">
-    <div class="split-head">
-      <p class="label">Le principe</p>
-      <h2>Un appel manqué ne revient jamais.</h2>
+<section id="fonctionnement">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Le principe</p>
+      <h2>Trois sonneries, puis c'est nous qui décrochons.</h2>
+      <p>Vous gardez votre numéro et votre téléphone. Quand vous ne répondez pas, l'appel bascule tout seul sur LIGNE.</p>
     </div>
-    <div class="split-body">
-      <p class="big">Un client qui tombe sur une messagerie raccroche, et appelle le suivant. LIGNE s'intercale exactement à ce moment-là : après quelques sonneries, l'appel bascule vers un agent qui parle comme votre secrétariat, sans jamais dire qu'il est une machine.</p>
-    </div>
-  </section>
-
-  <section class="steps">
-    <article class="step">
-      <span class="step-num">01</span>
-      <h3>Vous ne décrochez pas</h3>
-      <p>Après le nombre de sonneries que vous choisissez, l'appel est renvoyé vers l'agent. Vous n'avez rien à activer, rien à installer sur votre téléphone.</p>
-    </article>
-    <article class="step">
-      <span class="step-num">02</span>
-      <h3>L'agent répond</h3>
-      <p>Il se présente au nom de votre entreprise, écoute, et qualifie : nature du problème, adresse, urgence, accès au logement. Il écarte les démarcheurs.</p>
-    </article>
-    <article class="step">
-      <span class="step-num">03</span>
-      <h3>Le rendez-vous se pose</h3>
-      <p>Il propose deux créneaux réellement libres dans votre agenda, confirme celui qui convient, et envoie un SMS de confirmation au client.</p>
-    </article>
-  </section>
-
-  <section class="band"><figure><img src="images/detail.jpg" alt="Téléphone et outils sur l'établi d'un plombier"></figure></section>
-
-  <section class="listen" id="ecoute">
-    <div class="listen-inner">
-      <div class="listen-head">
-        <p class="label">Un appel, en vrai</p>
-        <h2>Voilà ce que le client entend.</h2>
-        <p class="muted">Extrait d'une conversation type, avec une cliente dont l'évier fuit. Deux minutes, un rendez-vous, aucune question à laquelle vous devrez répondre le soir.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Le renvoi</h3>
+        <p>Après trois sonneries sans réponse, votre opérateur renvoie l'appel vers votre ligne LIGNE. Rien à changer pour vos clients, rien à installer chez vous.</p>
       </div>
-      <div class="phone">
-        <div class="phone-top"><span>LIGNE</span><span class="timer">01:47</span></div>
-        <div class="bubble agent"><span class="who">Agent</span>Bonjour, atelier Martin, j'écoute.</div>
-        <div class="bubble client"><span class="who">Cliente</span>Bonjour, j'ai une fuite sous l'évier, ça coule dans le placard.</div>
-        <div class="bubble agent"><span class="who">Agent</span>D'accord. Est-ce que l'eau arrive encore en ce moment ?</div>
-        <div class="bubble client"><span class="who">Cliente</span>J'ai fermé le robinet d'arrêt, ça semble s'être calmé.</div>
-        <div class="bubble agent"><span class="who">Agent</span>Parfait. Je peux vous proposer jeudi à 9 h, ou vendredi à 14 h.</div>
-        <div class="bubble client"><span class="who">Cliente</span>Jeudi 9 h, très bien.</div>
-        <div class="bubble sys">Rendez-vous créé dans l'agenda · SMS envoyé</div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>La conversation</h3>
+        <p>L'agent répond en français, comprend le problème et l'urgence, puis prend le nom, l'adresse et le numéro. Une question à la fois, comme au téléphone.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Le rendez-vous</h3>
+        <p>Il lit les créneaux réellement libres de votre agenda, en propose trois, pose celui qui convient et envoie un SMS de confirmation au client.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="dodont">
-    <article>
-      <h3>Ce que l'agent fait</h3>
-      <ul class="ok">
-        <li>Répond à toute heure, y compris quand vous êtes sous un évier</li>
-        <li>Qualifie la demande et note l'adresse exacte</li>
-        <li>Pose le rendez-vous dans l'agenda, sans double réservation</li>
-        <li>Envoie un SMS de confirmation au client</li>
-        <li>Vous envoie un résumé écrit après chaque appel</li>
+<section id="inclus" style="background:var(--cream-2)">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Ce qui est inclus</p>
+      <h2>Un vrai standard, pas un répondeur.</h2>
+      <p>Tout ce qu'un secrétariat ferait, sans les horaires et sans les congés.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ico">◆</div>
+        <h3>Il comprend le métier</h3>
+        <p>Fuite, panne, ballon à changer, tableau électrique : l'agent qualifie la demande et repère ce qui est urgent.</p>
+      </div>
+      <div class="card">
+        <div class="ico">◆</div>
+        <h3>Il propose de vrais créneaux</h3>
+        <p>Il lit votre agenda Google, écarte ce qui est pris et propose trois horaires réellement disponibles.</p>
+      </div>
+      <div class="card">
+        <div class="ico">◆</div>
+        <h3>Il pose le rendez-vous</h3>
+        <p>L'événement est créé directement dans l'agenda, avec le nom, l'adresse et le motif de l'intervention.</p>
+      </div>
+      <div class="card">
+        <div class="ico">◆</div>
+        <h3>Il confirme par SMS</h3>
+        <p>Le client reçoit le jour, l'heure et l'adresse. Moins d'oublis, moins de rendez-vous annulés.</p>
+      </div>
+      <div class="card">
+        <div class="ico">◆</div>
+        <h3>Il vous envoie le résumé</h3>
+        <p>Après chaque appel : qui a appelé, pour quoi, et ce qui a été décidé. Vous reprenez la main sans réécouter.</p>
+      </div>
+      <div class="card">
+        <div class="ico">◆</div>
+        <h3>Il détecte les urgences</h3>
+        <p>Une fuite active ou une panne de chauffage en hiver passe devant, avec le créneau le plus tôt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <p class="kicker">La voix</p>
+      <h2>Une voix française, posée, qui ne lit pas un menu.</h2>
+      <p>Elle coupe la parole, se reprend, demande de répéter. Bref, elle parle comme quelqu'un.</p>
+    </div>
+    <div class="dialogue">
+      <div class="bubble client">Allô ? Oui, bonjour, j'ai un problème de chauffe-eau.</div>
+      <div class="bubble agent">Bonjour. Il ne chauffe plus du tout, ou l'eau est tiède ?</div>
+      <div class="bubble client">Plus du tout depuis hier soir.</div>
+      <div class="bubble agent">D'accord. Je vous propose demain à 8 heures ou à 11 heures. Laquelle vous arrange ?</div>
+      <div class="bubble client">Demain 8 heures, merci.</div>
+      <div class="bubble agent">C'est noté pour demain 8 heures, 12 rue des Lilas. Vous recevez un SMS de confirmation. Bonne journée.</div>
+    </div>
+  </div>
+</section>
+
+<section id="tarif">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <p class="kicker">Tarif</p>
+      <h2>Une seule formule, tout compris.</h2>
+      <p>Pas d'options, pas de frais d'installation, pas d'engagement.</p>
+    </div>
+    <div class="price-card">
+      <div class="tag">Formule unique</div>
+      <p class="price">99 €<small> / mois</small></p>
+      <p class="price-sub">400 minutes d'appels incluses par mois</p>
+      <ul class="includes">
+        <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#BCA666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Rendez-vous posés sans limite dans votre agenda</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#BCA666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> SMS de confirmation envoyés au client</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#BCA666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Résumé de chaque appel</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#BCA666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Votre numéro conservé, renvoi inclus</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#BCA666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Installation en 48 heures</li>
+        <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#BCA666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Sans engagement, résiliable à tout moment</li>
       </ul>
-    </article>
-    <article>
-      <h3>Ce qu'il ne fait pas</h3>
-      <ul class="no">
-        <li>Il ne donne pas de prix au téléphone</li>
-        <li>Il ne signe pas de devis à votre place</li>
-        <li>Il ne remplace pas votre jugement sur un chantier</li>
-      </ul>
-      <p class="note">Chaque appel reste enregistré et consultable. Vous décidez de ce qui est automatique, et de ce qui vous revient.</p>
-    </article>
-  </section>
-
-  <section class="pricing" id="tarifs">
-    <div class="pricing-head">
-      <p class="label">Tarifs</p>
-      <h2>Un agent, un abonnement.</h2>
-      <p class="muted">Par mois, par agent, sans engagement. Le prix baisse si vous équipez plusieurs véhicules.</p>
+      <a class="btn btn-gold" href="abonnement.html">Prendre l'abonnement</a>
+      <p class="price-foot">Au-delà de 400 minutes : 0,15 € la minute.</p>
     </div>
-    <div class="cards">
-      <article class="card">
-        <h3>Essentiel</h3>
-        <p class="price">60 €<span>/ mois</span></p>
-        <p class="for">Pour un artisan seul qui rate quelques appels par semaine.</p>
-        <ul>
-          <li>Appels entrants illimités</li>
-          <li>Prise de rendez-vous dans un agenda</li>
-          <li>SMS de confirmation au client</li>
-          <li>Résumé écrit après chaque appel</li>
-        </ul>
-        <a class="btn ghost" href="abonnement.html?offre=essentiel">Choisir Essentiel</a>
-      </article>
+  </div>
+</section>
 
-      <article class="card featured">
-        <span class="rib">Le plus choisi</span>
-        <h3>Pro</h3>
-        <p class="price">99 €<span>/ mois</span></p>
-        <p class="for">Pour une entreprise à deux ou trois qui veut tout déléguer.</p>
-        <ul>
-          <li>Tout l'Essentiel</li>
-          <li>Deuxième numéro et agenda partagé</li>
-          <li>Transfert immédiat vers vous en cas d'urgence</li>
-          <li>Script et voix personnalisés</li>
-        </ul>
-        <a class="btn" href="abonnement.html?offre=pro">Choisir Pro</a>
-      </article>
-
-      <article class="card">
-        <h3>Multi</h3>
-        <p class="price">150 €<span>/ mois</span></p>
-        <p class="for">Pour une équipe de techniciens avec plusieurs tournées.</p>
-        <ul>
-          <li>Tout le Pro</li>
-          <li>Jusqu'à cinq agendas</li>
-          <li>Routage selon le métier et la zone</li>
-          <li>Statistiques d'appels et de rendez-vous</li>
-        </ul>
-        <a class="btn ghost" href="abonnement.html?offre=multi">Choisir Multi</a>
-      </article>
+<section id="questions" style="background:var(--cream-2)">
+  <div class="narrow">
+    <div class="section-head">
+      <p class="kicker">Questions</p>
+      <h2>Ce qu'on nous demande le plus.</h2>
     </div>
-  </section>
-
-  <section class="trades">
-    <p class="label">Fait pour</p>
-    <div class="chips">
-      <span>Plomberie</span><span>Électricité</span><span>Chauffage</span><span>Serrurerie</span><span>Toiture</span><span>Maintenance</span>
-    </div>
-  </section>
-
-  <section class="faq" id="faq">
-    <h2>Questions fréquentes</h2>
     <details>
-      <summary>Est-ce que ça remplace un secrétariat ?</summary>
-      <p>Pour la prise de rendez-vous, oui. Pour le reste — devis, relances, litiges — non. L'agent s'arrête là où commence votre métier.</p>
+      <summary>Est-ce que je garde mon numéro ?</summary>
+      <p>Oui. Vous ne changez rien : votre numéro reste chez votre opérateur, et le renvoi sur non-réponse bascule l'appel vers LIGNE après trois sonneries. Vos clients voient toujours votre numéro habituel.</p>
     </details>
     <details>
-      <summary>Où arrivent les rendez-vous ?</summary>
-      <p>Dans l'agenda que vous utilisez déjà : Google Agenda, Outlook, ou votre logiciel de gestion s'il expose un connecteur. Rien ne change dans vos habitudes.</p>
+      <summary>Et si l'appel est une vraie urgence ?</summary>
+      <p>L'agent repère les mots qui comptent : fuite active, plus d'eau, plus de chauffage en hiver, danger électrique. Il le signale dans le résumé et propose le créneau le plus tôt.</p>
     </details>
     <details>
-      <summary>Et si l'appel est vraiment urgent ?</summary>
-      <p>Vous définissez les mots qui déclenchent un transfert immédiat : inondation, odeur de gaz, porte bloquée, personne vulnérable. L'agent vous passe l'appel, où que vous soyez.</p>
+      <summary>Est-ce que ça marche avec mon agenda ?</summary>
+      <p>Avec Google Agenda aujourd'hui. L'agent lit les créneaux libres entre 8 heures et 18 heures et y écrit directement le rendez-vous. D'autres agendas arrivent ensuite.</p>
     </details>
     <details>
-      <summary>Faut-il changer de numéro ?</summary>
-      <p>Non. On active un simple renvoi d'appel après quelques sonneries. Votre numéro reste le même, et vous pouvez reprendre la main à tout moment.</p>
+      <summary>Le client sait-il qu'il parle à une intelligence artificielle ?</summary>
+      <p>L'agent ne le cache pas : si le client le demande, il répond simplement que oui. Le but n'est pas de tromper, c'est de ne pas laisser sonner dans le vide.</p>
     </details>
     <details>
-      <summary>Combien de temps pour l'installer ?</summary>
-      <p>Deux jours ouvrés en général : un appel d'une heure pour écrire le script, puis la mise en service. Vous testez vous-même en appelant votre propre ligne.</p>
+      <summary>Et s'il ne sait pas répondre ?</summary>
+      <p>Il prend le motif et les coordonnées, dit que l'artisan rappellera, et vous retrouvez la demande dans le résumé de l'appel.</p>
     </details>
-  </section>
-
-  <section class="cta" id="contact">
-    <p class="label">Passons à l'essai</p>
-    <h2>Faites-vous appeler.<br>On verra bien.</h2>
-    <p>Le plus simple reste d'entendre l'agent sur votre propre ligne, avec vos mots et vos horaires.</p>
-    <div class="hero-actions center">
-      <a class="btn" href="#tarifs">Voir les tarifs</a>
-      <a class="link" href="#faq">Poser une question <span>→</span></a>
-    </div>
-  </section>
+    <details>
+      <summary>Puis-je arrêter quand je veux ?</summary>
+      <p>Oui, sans engagement. Vous nous prévenez, le renvoi est désactivé et votre numéro reprend son fonctionnement normal le jour même.</p>
+    </details>
+  </div>
+</section>
 
 </main>
 
 <footer>
-  <div class="foot-top">
-    <span class="logo">LIGNE<span>.</span></span>
-    <p>L'agent vocal des artisans. De 60 à 150 € par mois, sans engagement.</p>
-  </div>
-  <div class="foot-bottom">
-    <span>© 2026 LIGNE</span>
-    <span>Page de démonstration · aucune donnée collectée</span>
+  <div class="wrap">
+    <div>
+      <img src="assets/logo-trim.png" alt="LIGNE">
+      <div>Le standard téléphonique des artisans.</div>
+    </div>
+    <div>
+      <div><a href="abonnement.html">Souscrire</a></div>
+      <div style="margin-top:8px"><a href="mailto:leandre.basso7@gmail.com">leandre.basso7@gmail.com</a></div>
+      <div style="margin-top:8px">© 2026 LIGNE</div>
+    </div>
   </div>
 </footer>
 
