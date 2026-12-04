@@ -1,0 +1,27 @@
+{
+  "updated_at": "2026-12-04T21:10:00+01:00",
+  "demo": false,
+  "kpis": {
+    "mrr": 0,
+    "clients": 0,
+    "leads7": 0,
+    "conv": "",
+    "rdv7": 0,
+    "appels7": 0,
+    "encaisse": 0,
+    "impayes": 0
+  },
+  "systeme": {
+    "agent": "LIGNE",
+    "statut": "inconnu",
+    "credit": null,
+    "seuil": 20,
+    "minutes_utilisees": 0,
+    "minutes_forfait": 200
+  },
+  "alertes": [],
+  "ventes": [],
+  "emails": [],
+  "banque": [],
+  "agents": []
+}
